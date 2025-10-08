@@ -1,0 +1,99 @@
+/* 
+TODO: Add styles to match the layout in the image.
+Note: you should only need to use flexbox properties and margin/padding to create the layout.
+*/
+
+body{
+    display: flex;
+    flex-direction: column;
+}
+
+header{
+    display: flex;
+    flex-direction: row; 
+    justify-content: space-around;
+}
+
+.logo{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    flex: 1 1 0;
+    margin: 10px;
+}
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-content: center;
+    flex: 1 1 0;
+    margin: 20px;
+}
+.user-actions{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex: 1 1 0;
+}
+.user-actions button{
+    margin: 10px;
+}
+
+.card-container{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-evenly;
+}
+.card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px 20px;
+}
+
+.features{
+    display: flex;
+    flex-flow: row;
+    justify-content: space-evenly;
+    margin-top: 35px;
+}
+.feature-item{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+.feature-item *{
+    display: flex;
+    justify-content: center;
+    padding: 0 30px;
+    text-align: center;  /*I Know we should only need flexbox properties and margin/padding
+                           but I could not figure out for the life of me why this was not 
+                           centering. Sorry. */
+}
+
+.footer-content{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.footer-section{
+    display: flex;
+    flex-flow: column wrap;
+    flex: 1 1 0;
+    margin: 10px 0px;
+}
+.footer-section a{
+    padding: 0 0 5px 0;
+}
+
+.social-links a{
+    flex: 1 0 0;
+    padding: 0 10px 0 0;
+}
+/* 
+Challenge: Use flexbox in media queries to create a responsive layout 
+*/
+
+
